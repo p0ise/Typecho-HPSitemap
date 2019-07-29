@@ -1,13 +1,13 @@
 <?php
 
 /**
- * sitemap生成工具。<a href='https://github.com/p0ise/Typecho-HPSitemapindex.php/archives/256/' title='help' target='_blank'>需要帮助?</a>
+ * sitemap生成工具。<a href='https://github.com/p0ise/Typecho-HPSitemap' title='help' target='_blank'>需要帮助?</a>
  *
  * @category widget
  * @package HPSitemap
  * @author Roogle&雷鬼&承影
- * @version 2.1
- * @link https://www.typecho.wiki
+ * @version 2.2
+ * @link https://github.com/p0ise/Typecho-HPSitemap
  */
 
 class HPSitemap_Plugin implements Typecho_Plugin_Interface

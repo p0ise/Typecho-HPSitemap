@@ -30,6 +30,5 @@
 
 优化版地址：
 - github主页：<https://github.com/p0ise/Typecho-HPSitemap>
-- 码云主页：<https://gitee.com/ETAS/Typecho-HPSitemap>
 
 原插件地址：https://www.typecho.wiki/archives/typecho-sitemap-generation-plugin-sitemap-bigdata.html

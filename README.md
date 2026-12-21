@@ -1,19 +1,14 @@
 # Typecho-HPSitemap
 快速生成typecho站点地图，采用百度移动sitemap协议，对百度爬虫更友好。
 
-
-
 - [x] 自定义链接解析
 - [x] 预发布文章筛除
 - [x] 独立页面地图
 - [x] 分类页面地图
 
-
 ## 实现原理：
 
 通过了Sitemap路径索引所方式，以1000篇文章为一个节点，生成一个单独的Sitemap.xml文件，然后再对生成的Sitemap.xml链接进行一个聚合。
-
-
 
 ## 食用方法：
 1. 下载后解压并将文件夹重命名为HPSitemap
@@ -23,8 +18,6 @@
   - 如果未开启伪静态，则URL为`你的域名/index.php/action/update_sitemap?auth=密匙`
 
 4. 监控该URL（频率可设置为5分钟左右，看个人需求）
-
-
 
 ## 插件地址：
 
